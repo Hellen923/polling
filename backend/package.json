@@ -1,0 +1,17 @@
+{
+  "name": "real-time-polling-backend",
+  "version": "1.0.0",
+  "description": "Backend configuration for real-time polling app using Firebase",
+  "main": "firebase-config.js",
+  "scripts": {
+    "deploy:rules": "firebase deploy --only firestore:rules",
+    "deploy": "firebase deploy"
+  },
+  "keywords": ["firebase", "firestore", "real-time", "polling"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "firebase-tools": "^13.0.0"
+  }
+}
